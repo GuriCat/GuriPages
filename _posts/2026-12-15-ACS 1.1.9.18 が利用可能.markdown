@@ -1,0 +1,112 @@
+---
+layout: post
+title: "ACS 1.1.9.18 が利用可能"
+date: 2026-12-15 00:00:00 +0900
+tags: [ACS]
+---
+2026年12月に IBM i Access Client Solutions (ACS) の最新バージョン**1.1.9.18**が公開されました。ここ数回はセキュリティ修正が中心でしたが、今回は久しぶりに**機能強化がメイン**のリリースです。
+
+<hr>
+<br>
+
+## 主な変更点
+
+[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
+
+**データ転送**
+
+- パイプ区切り(.psv)、セミコロン区切り(.ssv)のテキストファイルに対応
+
+**Run SQL Scripts**
+
+- キーボードやマウスホイールでフォントサイズを拡大・縮小・リセットできるようになった
+- テキストを新しい例(Example)として保存した後、その例ファイルを別タブで開くオプションを追加
+- アクションを実行しても結果タブや結果ウィンドウを開いたままにする設定を追加
+- 「すべてのエディターで検索」の結果で、ダブルクリックで該当行に移動できることをカーソルとツールチップで示すようになった
+
+**SQL パフォーマンス・センター**
+
+- パフォーマンス・モニター、プラン・キャッシュ・スナップショット、プラン・キャッシュ・イベント・モニターの一覧にサイズ列を追加
+- 保守される一時索引(Maintained Temporary Indexes)の表示に QRO Hash List 列と Plan Identifier List 列を追加(7.5 では SF99950 レベル3以降が必要)
+- 同じく保守される一時索引で、「Show Statements」を「Show Original Statement」に名称変更し、「Show All Statements」を追加
+
+**5250 セッション・マネージャー**
+
+- 編集メニューやポップアップメニューからセッション名を変更できるようになった
+
+多くは IBM i の IDEAS(要望ポータル)に寄せられた要望に応えたもので、地味ながら日々の作業で効いてくる改善です。
+
+このほか、管理者が全ユーザー向け(All Users)にインストールすると、管理者ユーザーでだけ `MSGSSL007` と `MSGDIR002` が発生する問題(APAR DT507252)も修正されています。1.1.9.14 以降で強化された `Private` ディレクトリの権限チェックに関連する問題で、今回のリリースでは CVE の修正はありません。
+
+<hr>
+<br>
+
+## 1.1.9.16・1.1.9.17 も要確認
+
+[ACS 1.1.9.15]({{ site.baseurl }}{% post_url 2026-08-25-ACS 1.1.9.15がリリース %})以降、このブログでは紹介していませんでしたが、間に次の2つのセキュリティ修正リリースがありました。
+
+- **1.1.9.16**(2026/9)：IBM i から送られた STRPCCMD、5250 マクロの RunProgram アクション、複数セッション・ファイル(.bch/.bchx)の Run アクションを悪用した任意コード実行の脆弱性(CVE 3件)を修正。これらの実行前に確認ダイアログが出るようになりました
+- **1.1.9.17**(2026/10)：悪意のある SFTP サーバーによるメモリー枯渇の脆弱性(CVE 2件)を修正
+
+1.1.9.15 以前のバージョンを使っている場合は、これらの修正も含む 1.1.9.18 への更新をお勧めします。1.1.9.16 以降はマクロや STRPCCMD の実行時に確認ダイアログが出るため、これらを自動処理に組み込んでいる環境では事前に動作を確認しておきましょう。
+
+<hr>
+<br>
+
+## 最近の更新履歴
+
+|ACSバージョン|利用可能年月|主な内容|
+|------------|-----------|--------|
+|1.1.9.18|2026/12|データ転送・Run SQL Scripts・SQLパフォーマンス・センター機能強化など|
+|1.1.9.17|2026/10|セキュリティ修正(CVE 2件)|
+|1.1.9.16|2026/9|セキュリティ修正(CVE 3件)|
+|1.1.9.15|2026/8|1.1.9.14 の不具合修正|
+|1.1.9.14|2026/8|セキュリティ修正(CVE 6件)|
+|1.1.9.13|2026/5|セキュリティ修正(CVE 3件)|
+
+<br>
+
+2026年は ACS が6回も更新されました。展開の手間はかかりますが、ACS は IBM i への入り口となるツールなので、なるべく最新に保っておきたいところです。なお、[ダウンロードページ](https://www.ibm.com/support/pages/ibm-i-access-client-solutions-5733xj1){:target="_blank"}(英語)によると、次回の更新は2027年5月に予定されています。
+
+- ACS関連リンク(英語)：[IBM i Access - Resources](https://www.ibm.com/support/pages/ibm-i-access-resources){:target="_blank"}
+- 更新履歴(英語)：[IBM i Access - ACS Updates](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}
+- ダウンロード(英語)：[IBM i Access Client Solutions](https://www.ibm.com/support/pages/ibm-i-access-client-solutions-5733xj1){:target="_blank"}
+
+{::comment}
+タグ
+tags: [V7R5, V7R4, ACS, TR]
+
+EOS
+V7R3
+V7R4
+V7R5
+V7R6
+ACS
+Db2
+DX
+HMC
+LTO
+Merlin
+Navigator
+NetServer
+NVMe
+OSS
+PTF
+POWER9
+POWER10
+POWER11
+RDi
+RDX
+RPG
+SQL
+SWMA
+TCP/IP
+TR
+技術情報
+ペーパー
+モダナイゼーション
+パフォーマンス
+運用
+セキュリティ
+その他
+{:/comment}
