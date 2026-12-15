@@ -11,28 +11,21 @@ tags: [ACS]
 
 ## 主な変更点
 
-IBMコミュニティの[ディスカッション](https://community.ibm.com/community/user/discussion/ibm-i-access-client-solutions-acs-1-1-9-18-is-now-available){:target="_blank"}(英語)で、IBM Champion の Rohit Chauhan さんが「今年のいくつかの更新とは違い、主要コンポーネントに注目すべき改善が多数入った」と紹介しています。……とはいえ、中身を見るとユーザーに大きなインパクトがある機能は見当たらず、細かな使い勝手の改善が中心です。[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
+IBMコミュニティの[ディスカッション](https://community.ibm.com/community/user/discussion/ibm-i-access-client-solutions-acs-1-1-9-18-is-now-available){:target="_blank"}(英語)で、IBM Champion の Rohit Chauhan さんが「今年のいくつかの更新とは違い、主要コンポーネントに注目すべき改善が多数入った」と紹介しています。……とはいえ、中身を見るとユーザーに大きなインパクトがある機能は見当たらず、細かな使い勝手の改善が中心に思えました。[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
 
-**データ転送**
+|機能|内容|
+|----|----|
+|データ転送|パイプ区切り(.psv)、セミコロン区切り(.ssv)のテキストファイルに対応|
+|Run SQL Scripts|キーボードやマウスホイールでフォントサイズを拡大・縮小・リセットできるようになった|
+|Run SQL Scripts|テキストを新しい例(Example)として保存した後、その例ファイルを別タブで開くオプションを追加|
+|Run SQL Scripts|アクションを実行しても結果タブや結果ウィンドウを開いたままにする設定を追加|
+|Run SQL Scripts|「すべてのエディターで検索」の結果で、ダブルクリックで該当行に移動できることをカーソルとツールチップで示すようになった|
+|SQL パフォーマンス・センター|パフォーマンス・モニター、プラン・キャッシュ・スナップショット、プラン・キャッシュ・イベント・モニターの一覧にサイズ列を追加|
+|SQL パフォーマンス・センター|保守される一時索引(Maintained Temporary Indexes)の表示に QRO Hash List 列と Plan Identifier List 列を追加(7.5 では SF99950 レベル3以降が必要)|
+|SQL パフォーマンス・センター|同じく保守される一時索引で、「Show Statements」を「Show Original Statement」に名称変更し、「Show All Statements」を追加|
+|5250 セッション・マネージャー|編集メニューやポップアップメニューからセッション名を変更できるようになった|
 
-- パイプ区切り(.psv)、セミコロン区切り(.ssv)のテキストファイルに対応
-
-**Run SQL Scripts**
-
-- キーボードやマウスホイールでフォントサイズを拡大・縮小・リセットできるようになった
-- テキストを新しい例(Example)として保存した後、その例ファイルを別タブで開くオプションを追加
-- アクションを実行しても結果タブや結果ウィンドウを開いたままにする設定を追加
-- 「すべてのエディターで検索」の結果で、ダブルクリックで該当行に移動できることをカーソルとツールチップで示すようになった
-
-**SQL パフォーマンス・センター**
-
-- パフォーマンス・モニター、プラン・キャッシュ・スナップショット、プラン・キャッシュ・イベント・モニターの一覧にサイズ列を追加
-- 保守される一時索引(Maintained Temporary Indexes)の表示に QRO Hash List 列と Plan Identifier List 列を追加(7.5 では SF99950 レベル3以降が必要)
-- 同じく保守される一時索引で、「Show Statements」を「Show Original Statement」に名称変更し、「Show All Statements」を追加
-
-**5250 セッション・マネージャー**
-
-- 編集メニューやポップアップメニューからセッション名を変更できるようになった
+<br>
 
 ちなみに PSV/SSV は、日本人にはなじみのない形式でしょう。パイプ(`|`)はカンマやタブと並んでよく使われる区切り文字の一つ([Wikipedia](https://en.wikipedia.org/wiki/Delimiter-separated_values){:target="_blank"}(英語))です。セミコロン区切りは、小数点にカンマを使う欧州で一般的です。Excel は Windows の地域設定にある「リストの区切り文字」で CSV を区切るため、欧州では CSV がセミコロン区切りになります([Microsoft Q&A](https://learn.microsoft.com/en-us/answers/a/11242502){:target="_blank"}(英語))。どちらも拡張子は `.txt` や `.csv` のままのことが多く、`.psv`・`.ssv` という拡張子はあまり見かけません。
 
