@@ -14,7 +14,7 @@ tags: [ACS]
 IBMコミュニティの[ディスカッション](https://community.ibm.com/community/user/discussion/ibm-i-access-client-solutions-acs-1-1-9-18-is-now-available){:target="_blank"}(英語)で、IBM Champion の Rohit Chauhan さんが「今年のいくつかの更新とは違い、主要コンポーネントに注目すべき改善が多数入った」と紹介しています。……とはいえ、中身を見るとユーザーに大きなインパクトがある機能は見当たらず、細かな使い勝手の改善が中心に思えました。[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
 
 <table>
-<thead><tr><th>機能</th><th>内容</th></tr></thead>
+<thead><tr style="background-color: var(--gray-200); color: var(--gray-900);"><th>機能</th><th>内容</th></tr></thead>
 <tbody>
 <tr><td>データ転送</td><td>パイプ区切り(.psv)、セミコロン区切り(.ssv)のテキストファイルに対応</td></tr>
 <tr><td rowspan="4">Run SQL Scripts</td><td>キーボードやマウスホイールでフォントサイズを拡大・縮小・リセットできるようになった</td></tr>
