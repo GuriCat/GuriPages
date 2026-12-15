@@ -11,7 +11,7 @@ tags: [ACS]
 
 ## 主な変更点
 
-[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
+IBMコミュニティの[ディスカッション](https://community.ibm.com/community/user/discussion/ibm-i-access-client-solutions-acs-1-1-9-18-is-now-available){:target="_blank"}(英語)で、IBM Champion の Rohit Chauhan さんが「今年のいくつかの更新とは違い、主要コンポーネントに注目すべき改善が多数入った」と紹介しています。[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
 
 **データ転送**
 
