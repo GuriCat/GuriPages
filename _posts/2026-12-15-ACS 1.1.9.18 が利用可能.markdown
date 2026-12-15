@@ -45,9 +45,9 @@ IBMコミュニティの[ディスカッション](https://community.ibm.com/com
 CUSNO,NAME,AMOUNT
 1001,"Tokyo, Japan",1234.50
 
-# TSV(タブ区切り)
-CUSNO	NAME	AMOUNT
-1001	Tokyo, Japan	1234.50
+# TSV(タブ区切り、␉ はタブ文字を表す)
+CUSNO␉NAME␉AMOUNT
+1001␉Tokyo, Japan␉1234.50
 
 # PSV(パイプ区切り)
 CUSNO|NAME|AMOUNT
