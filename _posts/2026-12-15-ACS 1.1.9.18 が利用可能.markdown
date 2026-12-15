@@ -38,7 +38,7 @@ IBMコミュニティの[ディスカッション](https://community.ibm.com/com
 
 <div class="message" markdown="1">
 
-**コラム：PSV/SSV とは**
+**💡 PSV/SSV とは**
 
 ちなみに PSV/SSV は、日本人にはなじみのない形式でしょう。パイプ(`|`)はカンマやタブと並んでよく使われる区切り文字の一つ([Wikipedia](https://en.wikipedia.org/wiki/Delimiter-separated_values){:target="_blank"}(英語))です。セミコロン区切りは、小数点にカンマを使う欧州で一般的です。Excel は Windows の地域設定にある「リストの区切り文字」で CSV を区切るため、欧州では CSV がセミコロン区切りになります([Microsoft Q&A](https://learn.microsoft.com/en-us/answers/a/11242502){:target="_blank"}(英語))。どちらも拡張子は `.txt` や `.csv` のままのことが多く、`.psv`・`.ssv` という拡張子はあまり見かけません。
 
@@ -91,7 +91,7 @@ CUSNO;NAME;AMOUNT
 
 <div class="message" markdown="1">
 
-**コラム：1.1.9.16 以降の確認ダイアログ**
+**⚠️ 1.1.9.16 以降の確認ダイアログ**
 
 なお、1.1.9.16 以降はマクロや **STRPCCMD の実行時に確認ダイアログが出る**ため、これらを自動処理に組み込んでいる環境では事前に動作を確認しておきましょう。
 
