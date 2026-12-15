@@ -9,8 +9,8 @@ IBM i Access Client Solutions (ACS) の最新バージョン**1.1.9.18**が公�
 <hr>
 ## 主な変更点
 
-<br>
-
+ 
+ 
 IBMコミュニティの[ディスカッション](https://community.ibm.com/community/user/discussion/ibm-i-access-client-solutions-acs-1-1-9-18-is-now-available){:target="_blank"}(英語)で、IBM Champion の Rohit Chauhan さんが「今年のいくつかの更新とは違い、主要コンポーネントに注目すべき改善が多数入った」と紹介しています。……とはいえ、中身を見るとユーザーに大きなインパクトがある機能は見当たらず、細かな使い勝手の改善が中心に思えました。[更新履歴ページ](https://www.ibm.com/support/pages/ibm-i-access-acs-updates){:target="_blank"}(英語)によると、1.1.9.18 は ESS ID `LCD8-2010-47` として公開されています。主な機能強化は下記のとおりです。
 
 <br>
