@@ -1,0 +1,87 @@
+---
+layout: post
+title: "IBMからのお歳暮"
+date: 2026-12-28 00:00:00 +0900
+tags: [その他]
+---
+今年もIBM(US)からプレゼントが届きました。
+
+IBM Champion特典グッズの2026年版です。同封の手紙に「予想より発送が遅くなりましたが、お待ちいただきありがとうございます」という趣旨の一文がありました。おかげで、ちょうどお歳暮の時期の到着です。
+
+*Thank you, IBM!*
+
+<br>
+
+## お品書き
+
+<br>
+
+同梱の「RETURNING CHAMPIONS 2026 ORDER」に書かれていた品目です。
+
+<br>
+
+| 番号 | 品名 | 内容 |
+|---|---|---|
+| CH26-00 | Certificate | 認定証 |
+| CH26-01 | Brumate | [BrüMate](https://www.brumate.jp/){:target="_blank"} のタンブラー |
+| CH26-02 | Lapel Pins | ピンバッジ(襟章) |
+| CH26-03 | Lanyards | ストラップ |
+| CH26-05 | ID Tags | IDタグ |
+| CH26-06 | Duffel Bag | [THULE](https://www.thule.com/ja-jp/){:target="_blank"} のダッフルバッグ |
+| CH26-07 | Mouse Pad | マウスパッド |
+| CH26-08 | Decal Sheet | ステッカー |
+| CH26-009 | Men's Polo - L | OGIO のポロシャツ(Lサイズ) |
+| CH26-019 | 1/4 Zip - L | Port Authority の1/4ジップ(Lサイズ) |
+
+<br>
+
+## 届いたもの
+
+<br>
+
+<img src="/GuriPages/image/2026-12-28_Swag.png" alt="届いたIBM Championグッズを広げ、品名を書き込んだ写真" width="800" />
+
+<br>
+
+過去の贈り物：[2024年版]({{ site.baseurl }}{% post_url 2024-12-30-IBMから贈り物 %}){:target="_blank"}、[2025年版]({{ site.baseurl }}{% post_url 2025-07-31-IBMから贈り物_2025年版 %}){:target="_blank"}
+
+<br>
+
+{::comment}
+タグ
+tags: [V7R5, V7R4, ACS, TR]
+
+EOS
+V7R3
+V7R4
+V7R5
+V7R6
+ACS
+Db2
+DX
+HMC
+LTO
+Merlin
+Navigator
+NetServer
+NVMe
+OSS
+PTF
+POWER9
+POWER10
+POWER11
+RDi
+RDX
+RPG
+SQL
+SWMA
+TCP/IP
+TR
+技術情報
+ペーパー
+モダナイゼーション
+パフォーマンス
+運用
+セキュリティ
+その他
+{:/comment}
