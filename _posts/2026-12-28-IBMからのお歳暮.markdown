@@ -20,18 +20,18 @@ IBM Champion特典グッズの2026年版です。同封の手紙に「予想よ�
 
 <br>
 
-| 番号 | 品名 | 内容 |
-|---|---|---|
-| CH26-00 | Certificate | 認定証 |
-| CH26-01 | Brumate | [BrüMate](https://www.brumate.jp/){:target="_blank"} のタンブラー |
-| CH26-02 | Lapel Pins | ピンバッジ(襟章) |
-| CH26-03 | Lanyards | ストラップ |
-| CH26-05 | ID Tags | IDタグ |
-| CH26-06 | Duffel Bag | [THULE](https://www.thule.com/ja-jp/){:target="_blank"} のダッフルバッグ |
-| CH26-07 | Mouse Pad | マウスパッド |
-| CH26-08 | Decal Sheet | ステッカー |
-| CH26-009 | Men's Polo - L | OGIO のポロシャツ(Lサイズ) |
-| CH26-019 | 1/4 Zip - L | Port Authority のクォータージップ(胸元までファスナーが開くプルオーバー、Lサイズ) |
+| <span style="display: inline-block; min-width: 10em;">品名</span> | 内容 |
+|---|---|
+| Certificate | 認定証 |
+| Brumate | [BrüMate](https://www.brumate.jp/){:target="_blank"} のタンブラー |
+| Lapel Pins | ピンバッジ(襟章) |
+| Lanyards | ストラップ |
+| ID Tags | IDタグ |
+| Duffel Bag | [THULE](https://www.thule.com/ja-jp/){:target="_blank"} のダッフルバッグ |
+| Mouse Pad | マウスパッド |
+| Decal Sheet | ステッカー |
+| Men's Polo - L | OGIO のポロシャツ(Lサイズ) |
+| 1/4 Zip - L | Port Authority のクォータージップ(胸元までファスナーが開くプルオーバー、Lサイズ) |
 
 <br>
 
